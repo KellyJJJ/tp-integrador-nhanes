@@ -1,0 +1,6 @@
+# Extra para ejecutar el notebook completo (Fases 3 y 4 con DoWhy y EconML)
+-r requirements.txt
+seaborn==0.13.2
+dowhy==0.14
+econml==0.17.1
+jupyter

@@ -1,0 +1,9 @@
+{
+ "fecha": "2026-12-08",
+ "semilla": 42,
+ "python": "3.12.3",
+ "scikit_learn": "1.9.1",
+ "numpy": "2.4.6",
+ "pandas": "3.0.6",
+ "n_adultos": 5712
+}

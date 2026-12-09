@@ -1,0 +1,206 @@
+{
+ "fnames": [
+  "num__edad",
+  "num__ratio_ingresos",
+  "num__imc",
+  "num__cintura_cm",
+  "num__pulso",
+  "num__min_sedentario_dia",
+  "num__colesterol_total",
+  "num__colesterol_hdl",
+  "num__hemoglobina_glicosilada",
+  "num__acido_urico",
+  "bin__hace_actividad_fisica",
+  "bin__diabetes_dx",
+  "cat__sexo_Hombre",
+  "cat__sexo_Mujer",
+  "cat__raza_etnia_Blanco no hispano",
+  "cat__raza_etnia_Mexicano-americano",
+  "cat__raza_etnia_Negro no hispano",
+  "cat__raza_etnia_Otra/multirracial",
+  "cat__raza_etnia_Otro hispano",
+  "cat__educacion_9no a 11vo grado",
+  "cat__educacion_Desconocido",
+  "cat__educacion_Menos de 9no grado",
+  "cat__educacion_Secundaria completa",
+  "cat__educacion_Terciario/universitario incompleto",
+  "cat__educacion_Universitario completo o mas",
+  "cat__tabaquismo_Desconocido",
+  "cat__tabaquismo_Ex fumador",
+  "cat__tabaquismo_Fumador actual",
+  "cat__tabaquismo_Nunca",
+  "cat__toma_alcohol_Desconocido",
+  "cat__toma_alcohol_No",
+  "cat__toma_alcohol_Si"
+ ],
+ "orig": [
+  "edad",
+  "ratio_ingresos",
+  "imc",
+  "cintura_cm",
+  "pulso",
+  "min_sedentario_dia",
+  "colesterol_total",
+  "colesterol_hdl",
+  "hemoglobina_glicosilada",
+  "acido_urico",
+  "hace_actividad_fisica",
+  "diabetes_dx",
+  "sexo",
+  "sexo",
+  "raza_etnia",
+  "raza_etnia",
+  "raza_etnia",
+  "raza_etnia",
+  "raza_etnia",
+  "educacion",
+  "educacion",
+  "educacion",
+  "educacion",
+  "educacion",
+  "educacion",
+  "tabaquismo",
+  "tabaquismo",
+  "tabaquismo",
+  "tabaquismo",
+  "toma_alcohol",
+  "toma_alcohol",
+  "toma_alcohol"
+ ],
+ "columnas": [
+  "edad",
+  "ratio_ingresos",
+  "imc",
+  "cintura_cm",
+  "pulso",
+  "min_sedentario_dia",
+  "colesterol_total",
+  "colesterol_hdl",
+  "hemoglobina_glicosilada",
+  "acido_urico",
+  "hace_actividad_fisica",
+  "diabetes_dx",
+  "sexo",
+  "raza_etnia",
+  "educacion",
+  "tabaquismo",
+  "toma_alcohol"
+ ],
+ "num": [
+  "edad",
+  "ratio_ingresos",
+  "imc",
+  "cintura_cm",
+  "pulso",
+  "min_sedentario_dia",
+  "colesterol_total",
+  "colesterol_hdl",
+  "hemoglobina_glicosilada",
+  "acido_urico"
+ ],
+ "bin": [
+  "hace_actividad_fisica",
+  "diabetes_dx"
+ ],
+ "cat": [
+  "sexo",
+  "raza_etnia",
+  "educacion",
+  "tabaquismo",
+  "toma_alcohol"
+ ],
+ "categorias": {
+  "sexo": [
+   "Hombre",
+   "Mujer"
+  ],
+  "raza_etnia": [
+   "Blanco no hispano",
+   "Mexicano-americano",
+   "Negro no hispano",
+   "Otra/multirracial",
+   "Otro hispano"
+  ],
+  "educacion": [
+   "9no a 11vo grado",
+   "Menos de 9no grado",
+   "Secundaria completa",
+   "Terciario/universitario incompleto",
+   "Universitario completo o mas"
+  ],
+  "tabaquismo": [
+   "Ex fumador",
+   "Fumador actual",
+   "Nunca"
+  ],
+  "toma_alcohol": [
+   "No",
+   "Si"
+  ]
+ },
+ "rangos": {
+  "edad": {
+   "p1": 18.0,
+   "p99": 80.0,
+   "mediana": 47.0
+  },
+  "ratio_ingresos": {
+   "p1": 0.02,
+   "p99": 5.0,
+   "mediana": 2.1
+  },
+  "imc": {
+   "p1": 17.6,
+   "p99": 51.3,
+   "mediana": 27.7
+  },
+  "cintura_cm": {
+   "p1": 67.7,
+   "p99": 146.354,
+   "mediana": 97.0
+  },
+  "pulso": {
+   "p1": 50.0,
+   "p99": 104.65999999999985,
+   "mediana": 72.0
+  },
+  "min_sedentario_dia": {
+   "p1": 60.0,
+   "p99": 960.0,
+   "mediana": 480.0
+  },
+  "colesterol_total": {
+   "p1": 108.0,
+   "p99": 294.4300000000003,
+   "mediana": 184.0
+  },
+  "colesterol_hdl": {
+   "p1": 26.0,
+   "p99": 100.86000000000058,
+   "mediana": 50.0
+  },
+  "hemoglobina_glicosilada": {
+   "p1": 4.5,
+   "p99": 11.0,
+   "mediana": 5.5
+  },
+  "acido_urico": {
+   "p1": 2.543,
+   "p99": 9.1,
+   "mediana": 5.3
+  }
+ },
+ "metricas": {
+  "modelo": "Regresión logística Ridge (L2)",
+  "C": 0.1,
+  "auc": 0.7732099596231494,
+  "auc_lo": 0.7451786488490095,
+  "auc_hi": 0.796709645532924,
+  "brier": 0.18256039453616124,
+  "brier_base": 0.22748687472683587,
+  "ece": 0.027394107081283953,
+  "prevalencia": 0.34996498599439774,
+  "n_train": 4569,
+  "n_test": 1143
+ }
+}

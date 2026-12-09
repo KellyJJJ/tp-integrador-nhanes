@@ -1,0 +1,78 @@
+{
+ "var_explicada": [
+  0.2717492503023608,
+  0.12428707459742884,
+  0.11282677157302054,
+  0.0911215637079167,
+  0.08477484681928979
+ ],
+ "autovalores": [
+  3.2617048808182654,
+  1.4917713936137977,
+  1.3542176514460529,
+  1.0936981381299598,
+  1.017520862830127,
+  0.9216172516651833,
+  0.8466728097952434,
+  0.7089060178507401
+ ],
+ "n_kaiser": 5,
+ "cargas": {
+  "PC1": {
+   "edad": 0.079,
+   "imc": 0.49,
+   "cintura_cm": 0.511,
+   "peso_kg": 0.522,
+   "talla_cm": 0.178,
+   "pulso": 0.069,
+   "colesterol_total": 0.01,
+   "colesterol_hdl": -0.262,
+   "hemoglobina_glicosilada": 0.188,
+   "acido_urico": 0.268,
+   "ratio_ingresos": -0.033,
+   "min_sedentario_dia": 0.077
+  },
+  "PC2": {
+   "edad": 0.561,
+   "imc": 0.124,
+   "cintura_cm": 0.132,
+   "peso_kg": -0.109,
+   "talla_cm": -0.498,
+   "pulso": -0.013,
+   "colesterol_total": 0.359,
+   "colesterol_hdl": 0.26,
+   "hemoglobina_glicosilada": 0.414,
+   "acido_urico": -0.123,
+   "ratio_ingresos": -0.01,
+   "min_sedentario_dia": -0.095
+  },
+  "PC3": {
+   "edad": 0.325,
+   "imc": -0.149,
+   "cintura_cm": -0.042,
+   "peso_kg": 0.015,
+   "talla_cm": 0.331,
+   "pulso": -0.455,
+   "colesterol_total": 0.153,
+   "colesterol_hdl": 0.167,
+   "hemoglobina_glicosilada": -0.062,
+   "acido_urico": 0.32,
+   "ratio_ingresos": 0.57,
+   "min_sedentario_dia": 0.267
+  },
+  "PC4": {
+   "edad": -0.313,
+   "imc": 0.178,
+   "cintura_cm": 0.073,
+   "peso_kg": 0.133,
+   "talla_cm": -0.066,
+   "pulso": 0.435,
+   "colesterol_total": 0.458,
+   "colesterol_hdl": 0.399,
+   "hemoglobina_glicosilada": -0.303,
+   "acido_urico": -0.159,
+   "ratio_ingresos": 0.294,
+   "min_sedentario_dia": 0.286
+  }
+ }
+}

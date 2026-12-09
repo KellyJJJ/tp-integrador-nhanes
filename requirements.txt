@@ -1,0 +1,12 @@
+# Entorno completo para reproducir el proyecto (datos, modelos, tests y app)
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.15.3
+scikit-learn==1.9.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+networkx==3.7
+joblib==1.6.0
+streamlit==1.68.0
+pytest==9.2.0
+ruff
