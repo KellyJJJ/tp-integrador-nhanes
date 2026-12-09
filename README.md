@@ -8,7 +8,7 @@
 ![Estilo](https://img.shields.io/badge/estilo-ruff-orange)
 
 > **TP Integrador · Estadística Aplicada y Modelos de Regresión** · Universidad Católica Argentina (UCA)
-> **App desplegada:** `https://TU-APP.streamlit.app` &nbsp;·&nbsp; **Informe:** [`Informe_TP_Integrador_Kelly_Jimenez.pdf`](Informe_TP_Integrador_Kelly_Jimenez.pdf) &nbsp;·&nbsp; **Bitácora:** [`BITACORA.md`](BITACORA.md)
+> **App desplegada:** > **App desplegada:** [tp-integrador-nhanes.streamlit.app](https://tp-integrador-nhanes-fkzbtw4tcekmvhzhpul9mq.streamlit.app/) · ... &nbsp;·&nbsp; **Informe:** [`Informe_TP_Integrador_Kelly_Jimenez.pdf`](Informe_TP_Integrador_Kelly_Jimenez.pdf) &nbsp;·&nbsp; **Bitácora:** [`BITACORA.md`](BITACORA.md)
 
 ## 👩‍💻 Equipo y roles (Scrum)
 
