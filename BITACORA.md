@@ -9,7 +9,7 @@ Proyecto individual: se asumen los cuatro roles Scrum (Project Lead & Scrum Mast
 ---
 
 ## Entrada 1 — Marco estratégico e hipótesis
-*Firma: Project Lead & Scrum Master*
+*Project Lead & Scrum Master*
 
 **Pregunta fundacional.** ¿Las personas que hacen actividad física tienen menor presión arterial, y cuánto de esa diferencia es efecto real de la actividad y no de la edad, el peso u otros hábitos?
 
@@ -35,7 +35,7 @@ Es una pregunta con **dos niveles** que el proyecto distingue a propósito:
 ---
 
 ## Entrada 2 — Matriz de decisiones estadísticas y supuestos
-*Firma: ⚙️ Backend ML/Causal y 🔍 QA*
+Backend ML/Causal y 🔍 QA*
 
 | # | Tema | Qué se testeó | Qué se encontró | Decisión y justificación |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ Es una pregunta con **dos niveles** que el proyecto distingue a propósito:
 ---
 
 ## Entrada 3 — Autopsia de experimentos fallidos (*Data Autopsy*)
-*Firma: 🔍 QA*
+*QA*
 
 ### Falla 1 — Una categoría "Desconocido" de 2 personas rompió el modelo de regresión
 - **Qué pasó.** Se había tratado el faltante de tabaquismo como una categoría propia `Desconocido`, igual que en educación. Pero solo **2 personas** tenían ese faltante.
@@ -82,7 +82,7 @@ Es una pregunta con **dos niveles** que el proyecto distingue a propósito:
 ---
 
 ## Entrada 4 — Formalización del debate causal
-*Firma: ⚙️ Backend ML/Causal*
+*Backend ML/Causal*
 
 **Estimando.** `ATE = E[Y|do(T=1)] − E[Y|do(T=0)]`, con T = actividad física recreativa (sí/no) e Y = presión sistólica (mmHg).
 
@@ -120,7 +120,7 @@ Es una pregunta con **dos niveles** que el proyecto distingue a propósito:
 ---
 
 ## Entrada 5 — Trazabilidad y uso de asistentes de IA
-*Firma: 🔍 QA y 👑 Project Lead*
+*QA y Project Lead*
 
 El proyecto se desarrolló **en conjunto con un asistente de IA (Claude, de Anthropic)**, trabajando en diálogo: la autora definió el tema, eligió el dataset, formuló las preguntas y revisó e interpretó los resultados; el asistente ayudó a escribir y ejecutar el código, a armar el notebook y la app, y a explicar (y entender) los conceptos.
 
